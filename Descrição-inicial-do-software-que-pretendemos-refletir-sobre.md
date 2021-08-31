@@ -1,12 +1,14 @@
 # EducaON
 A melhor plataforma de ensino a distância!
 
+![Quadro canvas](https://github.com/ClaudioSiqueira/EducaON/blob/main/Pitch.png)
+
 ## O problema ou oportunidade percebida
 Muitas escolas e faculdades não possuem um sistema de cursos online
 Maduro.
 
 ## A razão ou justificativa para esta demanda
-Para as escolas que não possuem um sistema de cursos online maduro,
+Para as instituições que não possuem um sistema de cursos online maduro, ou as que precisam de um sistema mais robusto e fácil de usar,
 nossa plataforma visa resolver todos esses problemas (vídeo, replay, envio de
 tarefas e recursos disponibilizado pelo professor).
 
@@ -46,10 +48,10 @@ A princípio os usuários são divididos entre alunos e professores e podem inte
 
 ## Identifique os principais critérios de qualidade para o produto
 
-**Funcionalidade** – satisfaz a necessidade do cliente
-**Usabilidade** – a facilidade de utilização do software
-**Eficiência** – otimização do uso
-**Facilidade de manutenção**
+**Funcionalidade** – satisfaz a necessidade do cliente<br>
+**Usabilidade** – a facilidade de utilização do software<br>
+**Eficiência** – otimização do uso<br>
+**Facilidade de manutenção**<br>
 
 ## Avalie os riscos
 
