@@ -1,4 +1,5 @@
-Número do requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
+## Lista de requisitos
+Nº | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 --|--|--|--|--|--|--
 00 | Cadastrar cursos disponíveis na instituição e poder fazer isso automaticamente a partir de uma lista já existente. Na hora da criação deve ser possível também selecionar algumas informações que serão adicionadas (não necessariamente precisa inserir as mesmas informações para todas as instituições) | RF | - | Médio | Média | Baixo
 01 | Cadastrar disciplinas dos cursos automaticamente a partir de uma lista já existente | RF | - | Médio | Média | Baixo
