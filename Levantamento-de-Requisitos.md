@@ -5,7 +5,7 @@ Nº | Descrição | Classificação | Dependências | Esforço | Relevância | R
 01 | Cadastrar disciplinas dos cursos automaticamente a partir de uma lista já existente | RF | - | Médio | Média | Baixo
 02 | Cadastrar professores no sistema a partir de uma lista já existentes, para inserir os professores em lote e automaticamente notificá-los após o cadastro com as credenciais de acesso | RF | - | Médio | Média | Baixo
 03 | Cadastrar alunos no sistema a partir de dados já existentes (no excel, por exemplo) com código do aluno e informações que a escola pode selecionar a partir de suas necessidades | RF | 01 | Médio | Média | Baixo
-04 | Fazer upload de materiais de estudo | RF | 01, 02 | Alta | Médio
+04 | Professor Fazer upload de materiais de estudo | RF | 01, 02 | Alta | Médio
 05 | Poder abrir salas de aulas ao vivo para alunos e professor, com chat entre eles. O professor pode remover e mutar alunos e compartilhar a tela. Tanto o professor quanto os alunos podem ter a opção de abrir o áudio e a camera de vídeo | RF | 02, 03 | Alto | Alta | Médio
 
 
