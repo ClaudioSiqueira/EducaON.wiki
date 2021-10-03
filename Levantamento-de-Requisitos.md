@@ -1,6 +1,6 @@
 ## Lista de requisitos
 
-## Requisitos Funcionais
+### Requisitos Funcionais
 Nº | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 --|--|--|--|--|--|--
 00 | Instituição pode **cadastrar cursos disponíveis** na instituição e poder fazer isso automaticamente a partir de uma lista já existente. Na hora da criação deve ser possível também selecionar algumas informações que serão adicionadas (não necessariamente precisa inserir as mesmas informações para todas as instituições) | RF | - | Médio | Média | Baixo
@@ -16,7 +16,7 @@ Nº | Descrição | Classificação | Dependências | Esforço | Relevância | R
 10 | Sistema deve **mostrar quais aulas estão acontecendo no momento que o aluno entrou** (caso haja), para facilitar o aluno a acessar o conteúdo | RF | 00, 01, 02, 03 | Baixo | Média | Baixo
 
 
-## Requisitos Não Funcionais
+### Requisitos Não Funcionais
 Nº | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 --|--|--|--|--|--|--
 00 | **Limpar os arquivos enviados por alunos e professores da base de dados** após o semestre letivo para não consumir muitos recursos do servidor | RNF | - | Baixo | Média | Baixo
