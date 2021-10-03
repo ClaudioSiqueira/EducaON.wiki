@@ -1,6 +1,8 @@
 # Índice
 
-- [Lista inicial de requisitos](#Lista_inicial_de_requisitos)
+- [Lista inicial de requisitos](#lista-inicial-de-requisitos)
+- [Diagramas de caso de uso](#diagramas-de-caso-de-uso)
+- [Refinamento da lista de requisitos](#refinamento-da-lista-de-requisitos)
 
 ## Lista inicial de requisitos
 
