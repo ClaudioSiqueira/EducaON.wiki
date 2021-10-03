@@ -3,7 +3,7 @@
 - [Lista inicial de requisitos](#lista-inicial-de-requisitos)
   - [Descrição dos atributos dos requisitos](#descrição-dos-atributos-dos-requisitos)
 - [Diagramas de caso de uso](#diagramas-de-caso-de-uso)
-- [Refinamento da lista inicial de requisitos com priorização](#refinamento-da-lista-de-requisitos)
+- [Refinamento da lista inicial de requisitos com priorização](#refinamento-da-lista-inicial-de-requisitos-com-priorização)
 
 ## Lista inicial de requisitos
 
