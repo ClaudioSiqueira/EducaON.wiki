@@ -66,3 +66,17 @@ Os atores envolvidos no projeto são:
 - Aluno
 
 ![Diagrama de casos de uso](https://github.com/ClaudioSiqueira/EducaON/blob/main/assets/use-cases.jpeg)
+
+## Refinamento da lista inicial de requisitos
+
+- 00 - Instituição cadastrar cursos da instituição
+- 01 - Instituição cadastrar disciplinas
+- 02 - Instituição cadastrar professores
+- 03 - Instituição cadastrar  alunos
+- 04 - Professor pode fazer uploads de materiais
+- 05 - Professor pode abrir aulas ao vivo com os alunos
+- 06 - Professor pode abrir atividades para os alunos entregarem
+- 07 - Aluno pode fazer upload das atividades
+
+Os demais requisitos continuam sendo importantes para o software, mas os principais para poder criar um software funcional são esses listados.
+
