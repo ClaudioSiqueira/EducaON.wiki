@@ -3,7 +3,7 @@
 - [Lista inicial de requisitos](#lista-inicial-de-requisitos)
   - [Descrição dos atributos dos requisitos](#descrição-dos-atributos-dos-requisitos)
 - [Diagramas de caso de uso](#diagramas-de-caso-de-uso)
-- [Refinamento da lista de requisitos](#refinamento-da-lista-de-requisitos)
+- [Refinamento da lista inicial de requisitos com priorização](#refinamento-da-lista-de-requisitos)
 
 ## Lista inicial de requisitos
 
@@ -67,7 +67,7 @@ Os atores envolvidos no projeto são:
 
 ![Diagrama de casos de uso](https://github.com/ClaudioSiqueira/EducaON/blob/main/assets/use-cases.jpeg)
 
-## Refinamento da lista inicial de requisitos
+## Refinamento da lista inicial de requisitos com priorização
 
 - 00 - Instituição cadastrar cursos da instituição
 - 01 - Instituição cadastrar disciplinas
