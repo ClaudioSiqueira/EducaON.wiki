@@ -64,3 +64,5 @@ Os atores envolvidos no projeto são:
 - Instituição
 - Professor
 - Aluno
+
+![Diagrama de casos de uso](https://github.com/ClaudioSiqueira/EducaON/blob/main/assets/use-cases.jpeg)
