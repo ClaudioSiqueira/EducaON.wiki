@@ -28,6 +28,7 @@ Nº | Descrição | Classificação | Dependências | Esforço | Relevância | R
 --|--|--|--|--|--|--
 00 | **Limpar os arquivos enviados por alunos e professores da base de dados** após o semestre letivo para não consumir muitos recursos do servidor | RNF | - | Baixo | Média | Baixo
 01 | Sistema deve ter **alta disponibilidade**, principalmente nos horários com mais acesso (horário de aula, semana de prova etc) | RNF | - | Médio | Alto | Alto
+02 | A plataforma deve ser bonita visualmente e bem elaborada em termos de experiência do usuário, para o uso ser fácil e, principalmente, rápido | RNF | - | Baixo | Alto | Médio
 
 ## Descrição dos atributos dos requisitos
 
