@@ -1,6 +1,6 @@
 # Índice
 
-- [Lista inicial de requisitos](##Lista_inicial_de_requisitos)
+- [Lista inicial de requisitos](#Lista_inicial_de_requisitos)
 
 ## Lista inicial de requisitos
 
