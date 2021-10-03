@@ -1,6 +1,7 @@
 # Índice
 
 - [Lista inicial de requisitos](#lista-inicial-de-requisitos)
+  - [Descrição dos atributos dos requisitos](#descrição-dos-atributos-dos-requisitos)
 - [Diagramas de caso de uso](#diagramas-de-caso-de-uso)
 - [Refinamento da lista de requisitos](#refinamento-da-lista-de-requisitos)
 
@@ -54,3 +55,11 @@ Risco para o projeto. Pode ser:
 - Alto
 - Médio
 - Baixo
+
+
+## Diagramas de caso de uso
+
+Os atores envolvidos no projeto são:
+- Instituição
+- Professor
+- Aluno
