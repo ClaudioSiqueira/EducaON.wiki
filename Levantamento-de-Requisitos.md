@@ -1,13 +1,19 @@
 ## Lista de requisitos
 Nº | Descrição | Classificação | Dependências | Esforço | Relevância | Risco
 --|--|--|--|--|--|--
-00 | Cadastrar cursos disponíveis na instituição e poder fazer isso automaticamente a partir de uma lista já existente. Na hora da criação deve ser possível também selecionar algumas informações que serão adicionadas (não necessariamente precisa inserir as mesmas informações para todas as instituições) | RF | - | Médio | Média | Baixo
-01 | Cadastrar disciplinas dos cursos automaticamente a partir de uma lista já existente | RF | - | Médio | Média | Baixo
-02 | Cadastrar professores no sistema a partir de uma lista já existentes, para inserir os professores em lote e automaticamente notificá-los após o cadastro com as credenciais de acesso | RF | - | Médio | Média | Baixo
-03 | Cadastrar alunos no sistema a partir de dados já existentes (no excel, por exemplo) com código do aluno e informações que a escola pode selecionar a partir de suas necessidades | RF | 01 | Médio | Média | Baixo
-04 | Professor Fazer upload de materiais de estudo | RF | 01, 02 | Alta | Médio | Médio
+00 | Instituição pode **cadastrar cursos disponíveis** na instituição e poder fazer isso automaticamente a partir de uma lista já existente. Na hora da criação deve ser possível também selecionar algumas informações que serão adicionadas (não necessariamente precisa inserir as mesmas informações para todas as instituições) | RF | - | Médio | Média | Baixo
+01 | Instituição pode **cadastrar disciplinas dos cursos** automaticamente a partir de uma lista já existente | RF | - | Médio | Média | Baixo
+02 | Instituição **cadastrar professores no sistema** a partir de uma lista já existentes, para inserir os professores em lote e automaticamente notificá-los após o cadastro com as credenciais de acesso | RF | - | Médio | Média | Baixo
+03 | Instituição pode **cadastrar alunos no sistema** a partir de dados já existentes (no excel, por exemplo) com código do aluno e informações que a escola pode selecionar a partir de suas necessidades | RF | 01 | Médio | Média | Baixo
+04 | Professor **fazer upload de materiais de estudo e aluno poderá baixar esses materiais | RF | 01, 02 | Alta | Médio | Médio
 05 | Poder abrir salas de aulas ao vivo para alunos e professor, com chat entre eles. O professor pode remover e mutar alunos e compartilhar a tela. Tanto o professor quanto os alunos podem ter a opção de abrir o áudio e a camera de vídeo | RF | 02, 03 | Alto | Alta | Médio
-
+06 | Professor pode disponibilizar atividade para os alunos entregarem. A atividade deve ter um prazo limite. | RF | 00, 01, 02, 03 | Médio | Alta | Alto
+07 | Aluno pode fazer upload das atividades abertas pelo professor | RF | 00, 01, 02, 03, 08 | Médio | Alta | Alto
+08 | Professor pode fazer download de todos os arquivos que enviou para sua própria disciplina | RF | 00, 01, 02, 03, 04, 08 | Baixo | Médio | Baixo
+09 | Aluno pode fazer download de todos os materiais disponibilizados em todas as disciplinas do curso e todos os arquivos de atividade enviados | RF | 00, 01, 02, 03, 04, 08 | Baixo | Médio | Baixo
+10 | Limpar os arquivos enviados por alunos e professores da base de dados após o semestre letivo para não consumir muitos recursos do servidor | RNF | - | Baixo | Média | Baixo
+11 | Sistema deve mostrar quais aulas estão acontecendo no momento que o aluno entrou (caso haja), para faciliar o aluno a acessar o conteúdo | RF | 00, 01, 02, 03 | Baixo | Média | Baixo
+12 | Sistema deve ter alta disponibilidade, principalmente nos horários com mais acesso (horário de aula, semana de prova etc) | RNF | - | Médio | Alto | Alto
 
 ## Descrição dos atributos dos requisitos
 
