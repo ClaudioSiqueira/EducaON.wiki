@@ -12,5 +12,5 @@ Lista de tarefas:
 **Integrantes:** <br> 
 - Pedro Figueiredo - 41990455
 - Claudio Ramos - 41916565
-- Ye Wei Jiang - 41916492
-- Kevin Yao Ji - 41926293
+- Ye Wei Jiang - 41926293
+- Kevin Yao Ji - 41916492
